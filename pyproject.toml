@@ -4,11 +4,22 @@ version = "0.1.0"
 description = "Read-only MCP server for reporting on Sellercloud orders, profit, inventory, purchasing and returns"
 readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Trellis" }]
+keywords = ["mcp", "model-context-protocol", "sellercloud", "ecommerce", "reporting"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+]
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=4.0",
     "httpx>=0.27",
 ]
+
+[project.urls]
+Repository = "https://github.com/gotrellis/seller-cloud-mcp"
+Issues = "https://github.com/gotrellis/seller-cloud-mcp/issues"
 
 [project.scripts]
 seller-cloud-mcp = "seller_cloud_mcp.server:main"

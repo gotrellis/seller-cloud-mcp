@@ -59,7 +59,7 @@ def test_tools_are_declared_read_only_and_described():
 
 
 def test_names_read_as_reads_to_a_client_that_goes_by_verb():
-    # clio-idx infers an undeclared tool's class from its name, and treats a write verb as a write.
+    # Some clients ignore annotations and treat a tool whose name holds a write verb as a write.
     write = (
         r"(^|_)(create|update|delete|set|add|remove|upload|insert|put|patch|bulk_actions|switch|run|generate|send"
         r"|apply|cancel|pause|enable|disable|archive|mutate)"
